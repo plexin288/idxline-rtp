@@ -91,7 +91,22 @@ body::after {
 .live {
     color: #67d6a2;
     font-size: 16px;
+    animation: liveBlink 1.2s infinite;
+    text-shadow: 0 0 8px rgba(103, 214, 162, 0.7);
 }
+
+@keyframes liveBlink {
+    0%, 100% {
+        opacity: 1;
+        text-shadow: 0 0 8px rgba(103, 214, 162, 0.7);
+    }
+
+    50% {
+        opacity: 0.3;
+        text-shadow: 0 0 2px rgba(103, 214, 162, 0.2);
+    }
+}
+
 
 /* PROVIDER MENU */
 
