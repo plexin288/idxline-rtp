@@ -806,3 +806,22 @@ body::after {
   }
 
 }
+
+/* RTP LIVE neon emerald */
+.rtp-live {
+    color: #39FF88 !important;
+    text-shadow: 0 0 8px rgba(57, 255, 136, 0.6);
+    animation: liveBlink 1.5s ease-in-out infinite;
+}
+
+@keyframes liveBlink {
+    0%, 100% {
+        opacity: 1;
+        text-shadow: 0 0 8px rgba(57, 255, 136, 0.6);
+    }
+
+    50% {
+        opacity: 0.45;
+        text-shadow: 0 0 16px rgba(57, 255, 136, 0.9);
+    }
+}
