@@ -38,7 +38,7 @@
         <div class="stat-label">RTP RATA-RATA</div>
 
         <div class="average-number">
-            74.0<span>%</span>
+            <span id="averageRtpValue">92.4</span><span>%</span>
         </div>
     </div>
 
@@ -235,6 +235,49 @@
 </main>
 
 </div>
+    
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+    const gameCards = document.querySelectorAll(".game-card");
+    const averageRtp = document.getElementById("averageRtpValue");
+
+    function updateRTP() {
+
+        let totalRtp = 0;
+
+        gameCards.forEach(function (card) {
+
+            const rtpElement = card.querySelector(".rtp");
+            const progressBar = card.querySelector(".progress-bar");
+
+            // Random RTP antara 85% sampai 99%
+            const randomRtp = Number(
+                (85 + Math.random() * 14).toFixed(1)
+            );
+
+            // Update angka RTP
+            rtpElement.textContent = randomRtp + "%";
+
+            // Update progress bar
+            progressBar.style.width = randomRtp + "%";
+
+            totalRtp += randomRtp;
+        });
+
+        // Update RTP rata-rata
+        const average = totalRtp / gameCards.length;
+
+        averageRtp.textContent = average.toFixed(1);
+    }
+
+    // Update pertama saat halaman dibuka
+    updateRTP();
+
+    // Update random setiap 10 menit
+    setInterval(updateRTP, 10 * 60 * 1000);
+
+});
+</script>
 </body>
 </html>
