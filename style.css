@@ -888,7 +888,7 @@ body::after {
   }
 
   to {
-    transform: translateX(-1000%);
+    transform: translateX(-100%);
   }
 }
 
