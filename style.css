@@ -863,6 +863,11 @@ body::after {
   animation: idxlineTicker 25s linear infinite;
 }
 
+/* TES ANIMASI */
+.rtp-ticker-track {
+  animation: idxlineTicker 10s linear infinite !important;
+}
+
 .rtp-ticker-group {
   flex-shrink: 0;
   padding-right: 70px;
@@ -876,6 +881,7 @@ body::after {
   letter-spacing: 0.4px;
 }
 
+/* ANIMASI BERGERAK */
 @keyframes idxlineTicker {
   from {
     transform: translateX(0);
