@@ -903,3 +903,8 @@ body::after {
     font-size: 10px;
   }
 }
+
+/* FIX TICKER AGAR LOOP LEBIH MULUS */
+.rtp-ticker-group {
+  min-width: 100%;
+}
