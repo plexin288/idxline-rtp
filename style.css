@@ -888,7 +888,7 @@ body::after {
 /* ANIMASI BERGERAK */
 @keyframes idxlineTicker {
   from {
-    transform: translateX(calc(100vw + 100%));
+    transform: translateX(100%);
   }
 
   to {
