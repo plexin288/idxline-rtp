@@ -860,7 +860,7 @@ body::after {
 .rtp-ticker-track {
   display: flex;
   width: max-content;
-  animation: idxlineTicker 25s linear infinite;
+  animation: idxlineTicker 22s linear infinite;
 }
 
 /* TES ANIMASI */
@@ -874,6 +874,10 @@ body::after {
   white-space: nowrap;
 }
 
+.rtp-ticker-group[aria-hidden="true"] {
+  display: none;
+}
+
 .rtp-ticker-group span {
   color: #e5b653;
   font-size: 12px;
@@ -884,11 +888,11 @@ body::after {
 /* ANIMASI BERGERAK */
 @keyframes idxlineTicker {
   from {
-    transform: translateX(0%);
+    transform: translateX(calc(100vw + 100%));
   }
 
   to {
-    transform: translateX(-50%);
+    transform: translateX(-100%);
   }
 }
 
