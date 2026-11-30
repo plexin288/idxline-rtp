@@ -860,7 +860,7 @@ body::after {
 .rtp-ticker-track {
   display: flex;
   width: max-content;
-  animation: idxlineTicker 22s linear infinite;
+  animation: idxlineTicker 30s linear infinite;
 }
 
 /* TES ANIMASI */
