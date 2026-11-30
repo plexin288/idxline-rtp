@@ -893,12 +893,12 @@ body::after {
 
 @media (max-width: 600px) {
   .rtp-ticker {
-    height: 44px;
+    height: 36px;
     margin: 10px 0 16px;
-    padding: 0 12px;
+    padding: 0 10px;
   }
 
   .rtp-ticker-group span {
-    font-size: 12px;
+    font-size: 10px;
   }
 }
