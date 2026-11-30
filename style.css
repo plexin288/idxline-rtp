@@ -860,7 +860,7 @@ body::after {
 .rtp-ticker-track {
   display: flex;
   width: max-content;
-  animation: idxlineTicker 30s linear infinite;
+  animation: idxlineTicker 20s linear infinite;
 }
 
 .rtp-ticker-group {
@@ -879,11 +879,11 @@ body::after {
 /* ANIMASI BERGERAK */
 @keyframes idxlineTicker {
   from {
-    transform: translateX(0%);
+    transform: translateX(100%);
   }
 
   to {
-    transform: translateX(-50%);
+    transform: translateX(-100%);
   }
 }
 
