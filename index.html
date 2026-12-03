@@ -332,20 +332,33 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
     
+<!-- IDXLINE FROZEN GLASS SNOW -->
+
+<style>
+#idxline-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+}
+</style>
+
+<canvas id="idxline-snow"></canvas>
+
+<script>
 (() => {
   const canvas = document.getElementById("idxline-snow");
   if (!canvas) return;
 
-  const ctx = canvas.getContext("2d", {
-    alpha: true
-  });
+  const ctx = canvas.getContext("2d", { alpha: true });
 
   let width, height;
   let flakes = [];
   let lastFrame = 0;
 
-  const FPS = 30;
-  const frameInterval = 1000 / FPS;
+  const frameInterval = 1000 / 30;
 
   function resize() {
     const dpr = Math.min(window.devicePixelRatio || 1, 1.25);
@@ -376,20 +389,15 @@ document.addEventListener("DOMContentLoaded", function () {
     ctx.save();
     ctx.scale(s / 10, s / 10);
 
-    // Enam cabang kristal
     for (let i = 0; i < 6; i++) {
       ctx.save();
       ctx.rotate(i * Math.PI / 3);
 
-      // Batang utama
       ctx.beginPath();
       ctx.moveTo(0, 0);
       ctx.lineTo(0, -10);
-
-      // Cabang kiri dan kanan
       ctx.moveTo(0, -5);
       ctx.lineTo(-4, -7);
-
       ctx.moveTo(0, -5);
       ctx.lineTo(4, -7);
 
@@ -397,11 +405,9 @@ document.addEventListener("DOMContentLoaded", function () {
       ctx.lineWidth = 1.3;
       ctx.stroke();
 
-      // Refleksi biru es
       ctx.beginPath();
       ctx.moveTo(1, -1);
       ctx.lineTo(1, -8);
-
       ctx.strokeStyle = "rgba(100,205,255,0.65)";
       ctx.lineWidth = 0.6;
       ctx.stroke();
@@ -409,7 +415,6 @@ document.addEventListener("DOMContentLoaded", function () {
       ctx.restore();
     }
 
-    // Diamond di bagian tengah
     ctx.beginPath();
     ctx.moveTo(0, -3);
     ctx.lineTo(3, 0);
@@ -433,7 +438,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     flakes.forEach(f => {
       ctx.save();
-
       ctx.translate(f.x, f.y);
       ctx.rotate(f.rotation);
       ctx.globalAlpha = f.opacity;
@@ -462,6 +466,7 @@ document.addEventListener("DOMContentLoaded", function () {
   requestAnimationFrame(animate);
 })();
 </script>
+
 <!-- END IDXLINE FROZEN GLASS SNOW -->
 
 </body>
